@@ -1,0 +1,6 @@
+---
+homepage: https://dumbdata.co/
+documentation: https://github.com/Jude-Nwachukwu/gtm-consentpro-consent-mode
+versions:
+  - sha: 87dd0b4931639e7037222a3b325ed747a6baf3ff
+    changeNotes: Initial release.
